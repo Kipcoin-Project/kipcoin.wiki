@@ -1,5 +1,6 @@
 Official re-branding
-
+We have cloned the Litecoin freeware and have re-branded all of the source to Kipcoin to reflect the new forked crypto
+ 
 Kipcoin has been forked/cloned from the Litecoin source.
 
 
